@@ -1,0 +1,30 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/initial_background.png</file>
+        <file>images/game_background.png</file>
+        <file>images/player_avatar.png</file>
+        <file>images/devil_avatar.png</file>
+        <file>images/shoutgun.png</file>
+        <file>images/fire.png</file>
+        <file>images/live_round.png</file>
+        <file>images/blank_round.png</file>
+        <file>images/health.png</file>
+        <file>images/health_gray.png</file>
+        <file>images/handcuffs.png</file>
+        <file>images/hand_saw.png</file>
+        <file>images/cigarette.png</file>
+        <file>images/bear.png</file>
+        <file>images/magnifier.png</file>
+        <file>music/back_ground.mp3</file>
+        <file>music/change.wav</file>
+        <file>music/fire.wav</file>
+        <file>music/none.wav</file>
+        <file>music/win.mp3</file>
+        <file>music/lose.mp3</file>
+        <file>music/bear.mp3</file>
+        <file>music/cigarette.mp3</file>
+        <file>music/hand_saw.mp3</file>
+        <file>music/handcuffs.mp3</file>
+        <file>music/magnifier.mp3</file>
+    </qresource>
+</RCC>
